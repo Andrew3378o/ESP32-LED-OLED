@@ -1,0 +1,11 @@
+
+.pio/
+.build/
+libdeps/
+output/
+.vscode/
+.DS_Store
+Thumbs.db
+*.bak
+*.tmp
+*.log
